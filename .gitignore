@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+*.py[cod]
+models/transformers/*
+!models/transformers/README.md
+data/processed/*.csv
+results/predictions/*.csv
